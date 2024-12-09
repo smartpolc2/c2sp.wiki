@@ -4,4 +4,6 @@ Welcome to the c2sp wiki!
 
 [Requirements](https://github.com/smartpolc2/c2sp/wiki/Requirements)
 
+[Architecture](https://github.com/smartpolc2/c2sp/wiki/Architecture)
+
 
