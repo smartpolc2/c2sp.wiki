@@ -39,4 +39,21 @@ In respect to the USV Pollution Monitoring subsystem there are several physical 
 * C2 computer
 * Remote Control Device
 
+# Workflow 1: Modular system
+![image](https://github.com/user-attachments/assets/e82738d3-eec2-4fea-b99b-1df56ba494bc)
+Due to user’s requirements the SmartPol solution will work at the same pollution monitoring performances in case of existing of an USV and also in case of not using an USV, but having instead a normal boat or manual instalment of the Iot platform. The IoT platform which is part of both configurations is designed to work the same, collecting and transmitting data to shore center.
+The system’s architecture is designed such that the two subsystems will function independently, both of them having independent power sources. In case of USV the IoT platform will have a direct interface to the USV navigation (mobile platform Serial Server -  USV Navigation controller).
+
+# Workflow 2: Dual Remote Control Capability
+![image](https://github.com/user-attachments/assets/a2435396-74e1-4504-beec-452ab4af2b32)
+Due to user’s requirements the SmartPol solution will work with dual remote control capability, in one case a full telemetry solution will be used (main) and as a backup (secondary) a remote control capability using Lora data communication infrastructure.
+The system’s architecture is designed such that the two subsystems will function independently, both of them having independent power sources, processing power and specific software implementation.
+Continuous update to the navigation stat
+When the primary/main remote control capability is used, the Navigation Controller on the USV is fully responsible with sending commands and transmission of navigation status updates back to Remote Control.
+When the secondary remote control capability is used the Navigation Controller is used as an interface from the mobile platform Serial Server, which is only forwarding the navigation commands received from the C2 App user interface. Updates to the C2 App user interface of the navigation status is done by updating the USV’s GPS position.
+
+
+
+
+
 
