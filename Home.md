@@ -6,4 +6,6 @@ Welcome to the c2sp wiki!
 
 [Architecture](https://github.com/smartpolc2/c2sp/wiki/Architecture)
 
+[Communication](https://github.com/smartpolc2/c2sp/wiki/Communication)
+
 
