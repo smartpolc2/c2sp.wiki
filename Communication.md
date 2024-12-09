@@ -12,6 +12,12 @@ The SCC contains:
 -	Remote control device
 *) The C2 application also contains a Lora based backup navigation feature.
 
+The mobile platform contains:
+-	The USV (if the case) – responsible with displacement to the designated monitoring pollution area
+-	The IoT platform – responsible with pollution data acquisition
+-	Between the mobile platform and SCC there is a direct network communication infrastructure based on Lora technology
+
+
 
 
 
