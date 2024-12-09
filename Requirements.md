@@ -26,8 +26,20 @@
 8.	The remote control component should allow easy and safe remote navigation of the vessel;
 
 # The sensors (payload)
-9.	The sensors should be commerciall professional equipments;
+9.	The sensors should be commercially professional equipment's;
 10.	The collected sensor data should be collected to a storage devices that can be later accessed for further data processing;
+
+# The IoT platform
+11.	The IoT platform should accommodate the installation of different sensors;
+12.	The IoT platform should accommodate the data exchange from sensors to shore using a standardized communication environment;
+13.	The IoT platform should allow status availability between the pollution measuring platform and the shore;
+
+# The communication 
+14.	The communication should be available between the pollution measuring platform and the shore;
+15.	Location of the pollution measuring platform should be done through the communication link;
+16.	The communication range should be a minimum of 1km;
+
+
 
 
 
